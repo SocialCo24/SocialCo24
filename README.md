@@ -1,16 +1,24 @@
-## Hi there 👋
+# SocialCo.24
 
-<!--
-**SocialCo24/SocialCo24** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+SocialCo.24 builds editable WordPress websites for small businesses worldwide — free demo first, WhatsApp enquiries built in — and provides WordPress hosting for Rs.279/month.
 
-Here are some ideas to get you started:
+Run by Shariq Ansari since 2023, working remotely from Lahore, Pakistan, serving clients in Dubai/UAE, Pakistan and worldwide.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Services
+
+- Website development and web design for small businesses (WordPress)
+- WordPress hosting — Rs.279/month
+- Basic SEO setup
+- Social media marketing
+
+## How it works
+
+Every client sees a free demo of their website before paying, gets their own WordPress login to edit the site themselves, and can take customer enquiries and bookings straight on WhatsApp.
+
+Website packages: Dubai/UAE AED 399 one-time, Pakistan Rs.24,999 one-time, including 1 year free hosting; domain charges are separate.
+
+## Contact
+
+- Website: [SocialCo.24](https://socialco.shop)
+- Email: infosocialco.24@gmail.com
+- WhatsApp: +92 339 0063935
